@@ -1,7 +1,3 @@
-As of Version 9.3, Crystalarium comes with three built-in rulesets. Rulesets tell Crystalarium how the simulation should behave and what placeable blocks, called agents, are available. 
-
-# Crystalarium Ruleset
-
 The Crystalarium Ruleset is the default in crystalarium. It comes with 6 agents.
 
 ### 1. Stopper
