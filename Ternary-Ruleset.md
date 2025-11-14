@@ -41,4 +41,4 @@ The and gate has two inputs and one output. The side opposite the output acts as
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1eb2e4b4-7704-4228-a0d0-eb3121598930" />
 
-The or gate is similar to the and gate, except it outputs the highest of its two outputs.
+The or gate is similar to the and gate, except it outputs the highest of its two inputs.
